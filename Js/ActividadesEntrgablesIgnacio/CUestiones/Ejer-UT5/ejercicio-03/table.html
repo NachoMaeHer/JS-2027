@@ -58,8 +58,12 @@
           * El primer input en ese formulario.
           * El último input en ese formulario.
       ***/
-      let tabla = tabla.getElementByid("age-table");
-      let hijos = tabla.getElementByid("age-table").child;
+      let tabla = document.getElementById("age-table");
+      let labels = tabla.getElementsByTagName("label");
+      let primerTd = tabla.getElementsByTagName("td")[0];
+      let formSearch = document.querySelector('form[name="search"]');
+      let primerInput = formSearch.elements[0];
+      let ultimoInput = formSearch.elements[formSearch.elements.length - 1];
     </script>
   </body>
 </html>
