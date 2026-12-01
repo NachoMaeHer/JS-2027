@@ -49,7 +49,7 @@
       <input type="submit" value="Search!" />
     </form>
     <script>
-      /****
+      /**** PARTE A
       ¿Cómo encontrar?…
           * La tabla con id="age-table".
           * Todos los elementos labeldentro de la tabla (debería haber 3).
@@ -64,6 +64,25 @@
       let formSearch = document.querySelector('form[name="search"]');
       let primerInput = formSearch.elements[0];
       let ultimoInput = formSearch.elements[formSearch.elements.length - 1];
+      /**PARTE B */
+      document.querySelector("p.destacado");
+      document.querySelectorAll("p.destacado")[0];
+
+      /**PARTE C 
+  a) <h1 id="id1" class="c2">Título</h1> outerHTML incluye la propia etiqueta.
+
+  b) z[0].innerHTML -> Coche z es una NodeList con el div #id2; [0] es ese div.
+
+  c) null  No existe ningún elemento con id="id4";  getElementById devuelve null.
+
+  d) NodeList [] (vacía)  querySelectorAll nunca devuelve null: si no encuentra nada, devuelve una NodeList vacía.
+
+  e) t[0].innerHTML -> Coche El único div con clase c2 es el de "Coche".
+
+  f) x.innerHTML -> Título innerHTML solo devuelve el contenido, sin la etiqueta.
+
+  g) w.length -> 0 No hay ningún h3, así que la NodeList está vacía.
+*/
     </script>
   </body>
 </html>
