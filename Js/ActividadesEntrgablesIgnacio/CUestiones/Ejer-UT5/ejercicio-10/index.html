@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 10</title>
+  </head>
+  <body>
+    <script>
+      function crearTabla(filas, columnas) {
+        let tabla = document.createElement("table");
+        for (let i = 0; i < filas; i++) {
+          let fila = document.createElement("tr");
+          for (let j = 0; j < columnas; j++) {
+            let celda = document.createElement("td");
+            celda.textContent = `Fila ${i + 1}, Columna ${j + 1}`;
+            fila.appendChild(celda);
+          }
+          tabla.appendChild(fila);
+        }
+        document.body.appendChild(tabla);
+        return tabla;
+      }
+
+      let miTabla = crearTabla(3, 4);
+
+      /**PARTE B */
+      function insertarFilaAlPrincipio(tabla, columnas) {
+        let fila = document.createElement("tr");
+        for (let i = 0; i < columnas; i++) {
+          let celda = document.createElement("td");
+          celda.textContent = `Nueva Fila, Columna ${i + 1}`;
+          fila.appendChild(celda);
+        }
+        tabla.insertBefore(fila, tabla.firstChild);
+      }
+
+      /** PARTE C*/
+      function insertarTituloAntesDeTabla(tabla, texto) {
+        let titulo = document.createElement("h2");
+        titulo.textContent = texto;
+        tabla.parentNode.insertBefore(titulo, tabla);
+      }
+
+      /** PARTE D */
+      function eliminarFila(tabla, numeroFila) {
+        if (numeroFila >= 0 && numeroFila < tabla.rows.length) {
+          tabla.deleteRow(numeroFila);
+        } else {
+          console.error("Número de fila inválido");
+        }
+      }
+
+      /**PARTE E */
+      function duplicarTabla(tabla) {
+        let nuevaTabla = tabla.cloneNode(true);
+        tabla.parentNode.insertBefore(nuevaTabla, tabla.nextSibling);
+      }
+
+      /**function crearTabla(filas, columnas) {
+        let tabla = document.createElement("table");
+        let tb = document.createElement("tbody");
+        document.body.append(tabla);
+        tabla.append(tb);
+        for (let i = 0; i < filas; i++) {
+          let fila = document.createElement("tr");
+          for (let j = 0; j < columnas; j++) {
+            let celda = document.createElement("td");
+            celda.textContent = "Hola";
+            fila.append(celda);
+          }
+          tb.append(fila);
+        }
+        return tabla;
+      }
+      let t = crearTabla(4, 4);*/
+    </script>
+  </body>
+</html>
