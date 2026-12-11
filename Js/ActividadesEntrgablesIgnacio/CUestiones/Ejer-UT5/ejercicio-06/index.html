@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <body>
+    <div data-widget-name="menu">Elige el genero</div>
+
+    <script>
+      /*****
+     Escribe el código para obtener el atributo data-widget-name del documento y leer su valor.
+     ****/
+      /* Tu código */
+      let textLength = document.querySelectorAll("p").length;
+      let tex = document.querySelectorAll("p")[1].textContent;
+      let enlacesLength = document.querySelectorAll("a").length;
+      let primerEnlace = document.querySelectorAll("a")[0].href;
+      let penUltEnlace =
+        document.querySelectorAll("a")[
+          document.querySelectorAll("a").length - 2
+        ].href;
+
+      let pruebaEnlaces = [];
+      for (let i of document.querySelectorAll("a")) {
+        if (i.getAttribute("href") == "http://prueba") {
+          pruebaEnlaces.push(i);
+        }
+      }
+    </script>
+  </body>
+</html>
