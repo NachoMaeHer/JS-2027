@@ -20,6 +20,10 @@
       * Pero no comienza con http://internal.com.
     *************/
       // ...Tu código...
+      const elemento = document.querySelector('[data-widget-name]');
+
+      console.log(elemento.getAttribute('data-widget-name'));
+      console.log(elemento.dataset.widgetName);
     </script>
   </body>
 </html>
