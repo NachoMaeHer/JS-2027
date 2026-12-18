@@ -28,3 +28,19 @@ rows.forEach((row) => {
 
 // c)
 document.getElementById("resumen").textContent = `Productos caros: ${caros}`;
+//===============================================================================================
+//CORRECIÓN:
+
+//let tabla = document.getElementById("productos");
+//let filas = tabla.rows;
+//let caros;
+//let resumen = document-getElementById("resumen");
+
+//for (let i = 0; < filas.length; i++){
+//if(parseInt(filas[i].cells[1].textContent) > 100)
+//filas[i].classList.add("caro");
+//if(parseInt(filas[i].cells[2].textContent) === 0)
+//filas[i].classList.add("agotado");
+//else
+//filas[i].classList.remove("agotado");
+//}
